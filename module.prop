@@ -1,0 +1,6 @@
+id=photon_engine
+name=Photon Engine✨光子引擎
+version=v1.0.2-Beta
+versionCode=3
+author=乄代号9527
+description=基于Shell 事件驱动全场景能效调度器。集成了动态压制(墓碑)、深度休眠(Doze)、内存卫士及游戏场景。毫秒级响应，让后台更安静，前台更流畅，实现性能与续航的完美平衡。
